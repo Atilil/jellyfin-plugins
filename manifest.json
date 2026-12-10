@@ -9,6 +9,14 @@
     "imageUrl": "https://raw.githubusercontent.com/Atilil/watchsync/main/Jellyfin.Plugin.WatchSync/WatchSync.png",
     "versions": [
       {
+        "version": "2.1.0.0",
+        "changelog": "- Live sync merges the whole group like the full sync, instead of letting the\n  changed copy win: a partial playback no longer turns a played copy back to\n  not played.\n- The resume point follows the latest playback, including a partial rewatch\n  of a played copy.\n- Copies matching two copies with conflicting ids are left untouched and\n  reported in the log, so the wrong id can be fixed.\n- Disabled fields stay per copy: a reset or a merge never changes them, and\n  with watched status sync off, marking a copy as not played affects only it.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/Atilil/watchsync/releases/download/v2.1.0/watchsync-2.1.0.0.zip",
+        "checksum": "5fbd80d0138410448cab62c83ef666da",
+        "timestamp": "2026-12-10T22:12:17Z"
+      },
+      {
         "version": "2.0.1.0",
         "changelog": "- Fix the other copy's item page still showing \"not watched\" after a sync,\n  until Jellyfin was restarted (the library view was already correct).",
         "targetAbi": "12.0.0.0",
