@@ -45,12 +45,20 @@
   {
     "guid": "f4a2e8c1-9b3d-4f7a-b6c5-2d8e1a3f9b04",
     "name": "JellyTag",
-    "overview": "Overlays quality badges (resolution, HDR, codec, audio, language) on media posters and thumbnails",
-    "description": "JellyTag automatically overlays quality badges on your media posters and thumbnails: resolution, HDR and Dolby Vision, video codec, audio, language flags and VOST indicator. Badges are rendered server-side and visible on all Jellyfin clients.\n\nPer-panel configuration, SVG and text badge styles, custom badge upload, live preview and library filtering.",
+    "overview": "Overlays quality badges (resolution, HDR, codec, audio, language) on media posters, thumbs, backdrops and logos",
+    "description": "JellyTag automatically overlays quality badges on your media posters, thumbs, backdrops and logos: resolution, HDR and Dolby Vision, video codec, audio, language flags and VOST indicator. Badges are rendered server-side and visible on all Jellyfin clients.\n\nBadge profiles per library, per-panel configuration, image and text badge styles, custom badges and live preview.",
     "owner": "Atilili",
     "category": "General",
     "imageUrl": "https://raw.githubusercontent.com/Atilil/jellytag/main/Jellytag/Jellyfin.Plugin.JellyTag/JellyTag.png",
     "versions": [
+      {
+        "version": "4.0.0.0",
+        "changelog": "JellyTag 4.0 rebuilds how badges are placed and configured. Your 3.x settings\nare converted on first start and backed up to\n`<jellyfin data>/jellytag/config-3.x-backup.json`.\n- Badge profiles: each library uses its own profile, or no badges.\n- Nine positions per image; each zone has its own direction, margins and panel\n  gap. Panels move by drag and drop or arrow buttons.\n- Stable badge gap (#46), library badge (#20), badges on backdrops and logos\n  (#16).\n- Live preview of the settings being edited, without saving them.\n- Audio: \"Highest only\" now picks the best of all tracks; \"Default track only\"\n  keeps the 3.x behaviour (converted settings use it).",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/Atilil/jellytag/releases/download/v4.0.0/jellytag-4.0.0.0.zip",
+        "checksum": "43bbe31379ffedf042dd02ecba95d692",
+        "timestamp": "2026-12-13T10:34:46Z"
+      },
       {
         "version": "3.3.2.0",
         "changelog": "- Audio \"Channel layout\" text colors now apply to the 7.1, 5.1 and stereo badges.\n- An image that cannot be decoded is served unchanged instead of failing.\n- The live preview no longer saves the settings or clears the cache on every change.",
